@@ -1,0 +1,48 @@
+.btn {
+  @apply inline-flex items-center justify-center rounded px-4 py-2 font-medium transition;
+}
+.btn-sm {
+  @apply px-3 py-1 text-sm;
+}
+.btn-primary {
+  @apply bg-blue-600 text-white hover:bg-blue-700;
+}
+.btn-outline {
+  @apply border border-blue-600 bg-white text-blue-600 hover:bg-blue-50;
+}
+.btn-white {
+  @apply bg-white text-blue-700 hover:bg-blue-50;
+}
+.btn-success {
+  @apply bg-green-600 text-white hover:bg-green-700;
+}
+.btn-light {
+  @apply border border-gray-300 bg-white text-gray-800 hover:bg-gray-100;
+}
+
+.card {
+  @apply rounded-xl bg-white p-5 shadow;
+}
+
+.input {
+  @apply w-full rounded border border-gray-300 bg-white px-3 py-2 focus:border-blue-500 focus:outline-none;
+}
+
+.badge {
+  @apply inline-block rounded-full px-2.5 py-0.5 text-xs font-semibold;
+}
+.badge-success {
+  @apply bg-green-100 text-green-700;
+}
+.badge-info {
+  @apply bg-blue-100 text-blue-700;
+}
+.badge-warning {
+  @apply bg-yellow-100 text-yellow-700;
+}
+.badge-danger {
+  @apply bg-red-100 text-red-700;
+}
+.badge-gray {
+  @apply bg-gray-100 text-gray-700;
+}
